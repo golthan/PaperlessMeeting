@@ -1,6 +1,6 @@
 # Paperless Meeting System
 
-Hệ thống phòng họp không giấy tờ theo spec Live, không tích hợp AI Summary.
+Hệ thống phòng họp không giấy tờ
 
 ## Chức năng chính
 
