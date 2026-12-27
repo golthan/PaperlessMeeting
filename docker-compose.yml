@@ -41,7 +41,7 @@ services:
     depends_on:
       - postgres
 
-  # pgAdmin: day du hon, co ca so do quan he (ERD) de trinh bay khi bao ve.
+  # pgAdmin: day du hon, co ca so do quan he (ERD).
   # Chay: docker compose --profile tools up -d pgadmin    ->  http://localhost:8081
   pgadmin:
     image: dpage/pgadmin4:latest

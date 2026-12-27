@@ -1,4 +1,4 @@
-// Kiểm thử hộp đen mức API (57 ca của Chương 5, TC56 chạy trên giao diện).
+// Kiểm thử hộp đen mức API (57 ca, TC56 chạy trên giao diện).
 //   npm run test:api
 // Cần backend ở cổng 4000 và container paperless-meeting-postgres đang chạy.
 // Kịch bản tự tạo tài khoản và cuộc họp riêng rồi xoá sạch khi chạy xong, không đụng dữ liệu đang có.

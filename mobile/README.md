@@ -22,7 +22,7 @@ npm run android:build
 ```
 
 Chi tiết những gì script tự cấu hình (IP cho LiveKit, micro của emulator, quyền
-camera/micro) xem ở README gốc, mục "Chạy app Android bằng Emulator".
+camera/micro) xem ở [HUONG_DAN.md](../HUONG_DAN.md#app-android).
 
 ## Hai cách chạy
 
